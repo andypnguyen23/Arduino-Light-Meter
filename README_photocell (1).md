@@ -2,7 +2,6 @@
 
 Arduino light meter that reads a photoresistor and shows brightness on a row of 8 LEDs, like a bar graph: the brighter the room, the more LEDs turn on. The LEDs are driven through a 74HC595 shift register, so they use only 3 Arduino pins.
 
-Based on the Elegoo UNO R3 starter kit lesson.
 
 ## Hardware
 
