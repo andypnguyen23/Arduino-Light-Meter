@@ -1,7 +1,7 @@
 // Light Meter
 // A photoresistor controls how many of 8 LEDs are lit: the brighter the
 // room, the more LEDs turn on. Uses an Arduino UNO R3 and a 74HC595
-// shift register. Based on the Elegoo UNO R3 starter kit lesson (www.elegoo.com)
+// shift register. 
 //
 // Wiring:
 //   Photoresistor and a 1k ohm resistor form a voltage divider, with the
